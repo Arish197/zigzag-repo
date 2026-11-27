@@ -1,0 +1,6 @@
+{
+  "name": "ZigZag Bridge Walker",
+  "description": "A single-tap isometric arcade game where you guide a miniature bridge walker across sharp 90-degree turns, collecting gems at rising speed.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
